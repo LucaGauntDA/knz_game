@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-11-25T10:05:36.293Z",
+  "generatedAt": "2026-12-03T20:22:00.084Z",
   "plates": [
     {
       "oval": "A",
@@ -150,11 +150,277 @@
     },
     {
       "oval": "B",
+      "number": 10,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B10_easy.JPG",
+        "solution": "/kennzeichen_game/B/B10_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 11,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B11_easy.JPG",
+        "hard": "/kennzeichen_game/B/B11_hard.JPG",
+        "solution": "/kennzeichen_game/B/B11_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 12,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B12_easy.JPG",
+        "solution": "/kennzeichen_game/B/B12_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 13,
+      "countryName": "Belgien",
+      "stages": {
+        "solution": "/kennzeichen_game/B/B13_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 14,
+      "countryName": "Belgien",
+      "stages": {
+        "solution": "/kennzeichen_game/B/B14_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 15,
+      "countryName": "Belgien",
+      "stages": {
+        "solution": "/kennzeichen_game/B/B15_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 16,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B16_easy.JPG",
+        "hard": "/kennzeichen_game/B/B16_hard.JPG",
+        "solution": "/kennzeichen_game/B/B16_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 17,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B17_easy.JPG",
+        "hard": "/kennzeichen_game/B/B17_hard.JPG",
+        "solution": "/kennzeichen_game/B/B17_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 18,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B18_easy.JPG",
+        "hard": "/kennzeichen_game/B/B18_hard.JPG",
+        "solution": "/kennzeichen_game/B/B18_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 19,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B19_easy.JPG",
+        "solution": "/kennzeichen_game/B/B19_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
       "number": 1,
       "countryName": "Belgien",
       "stages": {
         "easy": "/kennzeichen_game/B/B1_easy.JPG",
         "solution": "/kennzeichen_game/B/B1_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 20,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B20_easy.JPG",
+        "solution": "/kennzeichen_game/B/B20_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 21,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B21_easy.JPG",
+        "hard": "/kennzeichen_game/B/B21_hard.JPG",
+        "solution": "/kennzeichen_game/B/B21_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 22,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B22_easy.JPG",
+        "hard": "/kennzeichen_game/B/B22_hard.JPG",
+        "solution": "/kennzeichen_game/B/B22_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 23,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B23_easy.JPG",
+        "hard": "/kennzeichen_game/B/B23_hard.JPG",
+        "solution": "/kennzeichen_game/B/B23_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 24,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B24_easy.JPG",
+        "hard": "/kennzeichen_game/B/B24_hard.JPG",
+        "solution": "/kennzeichen_game/B/B24_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 25,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B25_easy.JPG",
+        "hard": "/kennzeichen_game/B/B25_hard.JPG",
+        "solution": "/kennzeichen_game/B/B25_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 26,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B26_easy.JPG",
+        "hard": "/kennzeichen_game/B/B26_hard.JPG",
+        "solution": "/kennzeichen_game/B/B26_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 27,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B27_easy.JPG",
+        "hard": "/kennzeichen_game/B/B27_hard.JPG",
+        "solution": "/kennzeichen_game/B/B27_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 28,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B28_easy.JPG",
+        "hard": "/kennzeichen_game/B/B28_hard.JPG",
+        "solution": "/kennzeichen_game/B/B28_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 29,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B29_easy.JPG",
+        "hard": "/kennzeichen_game/B/B29_hard.JPG",
+        "solution": "/kennzeichen_game/B/B29_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 2,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B2_easy.JPG",
+        "hard": "/kennzeichen_game/B/B2_hard.JPG",
+        "solution": "/kennzeichen_game/B/B2_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 3,
+      "countryName": "Belgien",
+      "stages": {
+        "solution": "/kennzeichen_game/B/B3_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 4,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B4_easy.JPG",
+        "hard": "/kennzeichen_game/B/B4_hard.JPG",
+        "solution": "/kennzeichen_game/B/B4_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 5,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B5_easy.JPG",
+        "hard": "/kennzeichen_game/B/B5_hard.JPG",
+        "solution": "/kennzeichen_game/B/B5_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 6,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B6_easy.JPG",
+        "hard": "/kennzeichen_game/B/B6_hard.JPG",
+        "solution": "/kennzeichen_game/B/B6_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 7,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B7_easy.JPG",
+        "hard": "/kennzeichen_game/B/B7_hard.JPG",
+        "solution": "/kennzeichen_game/B/B7_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 8,
+      "countryName": "Belgien",
+      "stages": {
+        "solution": "/kennzeichen_game/B/B8_solution.JPG"
+      }
+    },
+    {
+      "oval": "B",
+      "number": 9,
+      "countryName": "Belgien",
+      "stages": {
+        "easy": "/kennzeichen_game/B/B9_easy.JPG",
+        "hard": "/kennzeichen_game/B/B9_hard.JPG",
+        "solution": "/kennzeichen_game/B/B9_solution.JPG"
       }
     },
     {
@@ -389,12 +655,219 @@
     },
     {
       "oval": "D",
+      "number": 10,
+      "countryName": "Deutschland",
+      "stages": {
+        "easy": "/kennzeichen_game/D/D10_easy.JPG",
+        "hard": "/kennzeichen_game/D/D10_hard.JPG",
+        "harder": "/kennzeichen_game/D/D10_harder.JPG",
+        "solution": "/kennzeichen_game/D/D10_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 11,
+      "countryName": "Deutschland",
+      "stages": {
+        "easy": "/kennzeichen_game/D/D11_easy.JPG",
+        "hard": "/kennzeichen_game/D/D11_hard.JPG",
+        "harder": "/kennzeichen_game/D/D11_harder.JPG",
+        "solution": "/kennzeichen_game/D/D11_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 12,
+      "countryName": "Deutschland",
+      "stages": {
+        "solution": "/kennzeichen_game/D/D12_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 13,
+      "countryName": "Deutschland",
+      "stages": {
+        "easy": "/kennzeichen_game/D/D13_easy.JPG",
+        "hard": "/kennzeichen_game/D/D13_hard.JPG",
+        "harder": "/kennzeichen_game/D/D13_harder.JPG",
+        "solution": "/kennzeichen_game/D/D13_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 14,
+      "countryName": "Deutschland",
+      "stages": {
+        "easy": "/kennzeichen_game/D/D14_easy.JPG",
+        "hard": "/kennzeichen_game/D/D14_hard.JPG",
+        "harder": "/kennzeichen_game/D/D14_harder.JPG",
+        "solution": "/kennzeichen_game/D/D14_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 15,
+      "countryName": "Deutschland",
+      "stages": {
+        "easy": "/kennzeichen_game/D/D15_easy.JPG",
+        "hard": "/kennzeichen_game/D/D15_hard.JPG",
+        "harder": "/kennzeichen_game/D/D15_harder.JPG",
+        "solution": "/kennzeichen_game/D/D15_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 16,
+      "countryName": "Deutschland",
+      "stages": {
+        "solution": "/kennzeichen_game/D/D16_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 17,
+      "countryName": "Deutschland",
+      "stages": {
+        "easy": "/kennzeichen_game/D/D17_easy.JPG",
+        "hard": "/kennzeichen_game/D/D17_hard.JPG",
+        "harder": "/kennzeichen_game/D/D17_harder.JPG",
+        "solution": "/kennzeichen_game/D/D17_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 18,
+      "countryName": "Deutschland",
+      "stages": {
+        "easy": "/kennzeichen_game/D/D18_easy.JPG",
+        "hard": "/kennzeichen_game/D/D18_hard.JPG",
+        "harder": "/kennzeichen_game/D/D18_harder.JPG",
+        "solution": "/kennzeichen_game/D/D18_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 19,
+      "countryName": "Deutschland",
+      "stages": {
+        "solution": "/kennzeichen_game/D/D19_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
       "number": 1,
       "countryName": "Deutschland",
       "stages": {
         "easy": "/kennzeichen_game/D/D1_easy.JPG",
         "hard": "/kennzeichen_game/D/D1_hard.JPG",
         "solution": "/kennzeichen_game/D/D1_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 20,
+      "countryName": "Deutschland",
+      "stages": {
+        "solution": "/kennzeichen_game/D/D20_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 21,
+      "countryName": "Deutschland",
+      "stages": {
+        "easy": "/kennzeichen_game/D/D21_easy.JPG",
+        "solution": "/kennzeichen_game/D/D21_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 22,
+      "countryName": "Deutschland",
+      "stages": {
+        "easy": "/kennzeichen_game/D/D22_easy.JPG",
+        "hard": "/kennzeichen_game/D/D22_hard.JPG",
+        "harder": "/kennzeichen_game/D/D22_harder.JPG",
+        "solution": "/kennzeichen_game/D/D22_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 23,
+      "countryName": "Deutschland",
+      "stages": {
+        "solution": "/kennzeichen_game/D/D23_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 24,
+      "countryName": "Deutschland",
+      "stages": {
+        "easy": "/kennzeichen_game/D/D24_easy.JPG",
+        "hard": "/kennzeichen_game/D/D24_hard.JPG",
+        "solution": "/kennzeichen_game/D/D24_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 2,
+      "countryName": "Deutschland",
+      "stages": {
+        "easy": "/kennzeichen_game/D/D2_easy.JPG",
+        "solution": "/kennzeichen_game/D/D2_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 3,
+      "countryName": "Deutschland",
+      "stages": {
+        "easy": "/kennzeichen_game/D/D3_easy.JPG",
+        "hard": "/kennzeichen_game/D/D3_hard.JPG",
+        "harder": "/kennzeichen_game/D/D3_harder.JPG",
+        "solution": "/kennzeichen_game/D/D3_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 4,
+      "countryName": "Deutschland",
+      "stages": {
+        "solution": "/kennzeichen_game/D/D4_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 5,
+      "countryName": "Deutschland",
+      "stages": {
+        "solution": "/kennzeichen_game/D/D5_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 6,
+      "countryName": "Deutschland",
+      "stages": {
+        "solution": "/kennzeichen_game/D/D6_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 7,
+      "countryName": "Deutschland",
+      "stages": {
+        "solution": "/kennzeichen_game/D/D7_solution.JPG"
+      }
+    },
+    {
+      "oval": "D",
+      "number": 9,
+      "countryName": "Deutschland",
+      "stages": {
+        "solution": "/kennzeichen_game/D/D9_solution.JPG"
       }
     },
     {
@@ -457,6 +930,16 @@
       "stages": {
         "easy": "/kennzeichen_game/EG/EG1_easy.JPG",
         "solution": "/kennzeichen_game/EG/EG1_solution.JPG"
+      }
+    },
+    {
+      "oval": "EST",
+      "number": 1,
+      "countryName": "Estland",
+      "stages": {
+        "easy": "/kennzeichen_game/EST/EST1_easy.JPG",
+        "hard": "/kennzeichen_game/EST/EST1_hard.JPG",
+        "solution": "/kennzeichen_game/EST/EST1_solution.JPG"
       }
     },
     {
@@ -762,6 +1245,15 @@
       }
     },
     {
+      "oval": "KP",
+      "number": 2,
+      "countryName": "KP",
+      "stages": {
+        "easy": "/kennzeichen_game/KP/KP2_easy.JPG",
+        "solution": "/kennzeichen_game/KP/KP2_solution.JPG"
+      }
+    },
+    {
       "oval": "KSA",
       "number": 1,
       "countryName": "Saudi-Arabien",
@@ -987,6 +1479,17 @@
       }
     },
     {
+      "oval": "MNE",
+      "number": 1,
+      "countryName": "Montenegro",
+      "stages": {
+        "easy": "/kennzeichen_game/MNE/MNE1_easy.JPG",
+        "hard": "/kennzeichen_game/MNE/MNE1_hard.JPG",
+        "harder": "/kennzeichen_game/MNE/MNE1_harder.JPG",
+        "solution": "/kennzeichen_game/MNE/MNE1_solution.JPG"
+      }
+    },
+    {
       "oval": "MS",
       "number": 1,
       "countryName": "Mauritius",
@@ -1084,6 +1587,15 @@
       "stages": {
         "easy": "/kennzeichen_game/P/P1_easy.JPG",
         "solution": "/kennzeichen_game/P/P1_solution.JPG"
+      }
+    },
+    {
+      "oval": "PL",
+      "number": 1,
+      "countryName": "Polen",
+      "stages": {
+        "easy": "/kennzeichen_game/PL/PL1_easy.JPG",
+        "solution": "/kennzeichen_game/PL/PL1_solution.JPG"
       }
     },
     {
@@ -1194,6 +1706,27 @@
       }
     },
     {
+      "oval": "ROU",
+      "number": 1,
+      "countryName": "ROU",
+      "stages": {
+        "easy": "/kennzeichen_game/ROU/ROU1_easy.JPG",
+        "hard": "/kennzeichen_game/ROU/ROU1_hard.JPG",
+        "solution": "/kennzeichen_game/ROU/ROU1_solution.JPG"
+      }
+    },
+    {
+      "oval": "ROU",
+      "number": 2,
+      "countryName": "ROU",
+      "stages": {
+        "easy": "/kennzeichen_game/ROU/ROU2_easy.JPG",
+        "hard": "/kennzeichen_game/ROU/ROU2_hard.JPG",
+        "harder": "/kennzeichen_game/ROU/ROU2_harder.JPG",
+        "solution": "/kennzeichen_game/ROU/ROU2_solution.JPG"
+      }
+    },
+    {
       "oval": "RSM",
       "number": 1,
       "countryName": "San Marino",
@@ -1296,6 +1829,37 @@
       "countryName": "Seychellen",
       "stages": {
         "solution": "/kennzeichen_game/SY/SY1_solution.JPG"
+      }
+    },
+    {
+      "oval": "SYR",
+      "number": 1,
+      "countryName": "SYR",
+      "stages": {
+        "easy": "/kennzeichen_game/SYR/SYR1_easy.JPG",
+        "hard": "/kennzeichen_game/SYR/SYR1_hard.JPG",
+        "solution": "/kennzeichen_game/SYR/SYR1_solution.JPG"
+      }
+    },
+    {
+      "oval": "SYR",
+      "number": 2,
+      "countryName": "SYR",
+      "stages": {
+        "easy": "/kennzeichen_game/SYR/SYR2_easy.JPG",
+        "hard": "/kennzeichen_game/SYR/SYR2_hard.JPG",
+        "solution": "/kennzeichen_game/SYR/SYR2_solution.JPG"
+      }
+    },
+    {
+      "oval": "SYR",
+      "number": 3,
+      "countryName": "SYR",
+      "stages": {
+        "easy": "/kennzeichen_game/SYR/SYR3_easy.JPG",
+        "hard": "/kennzeichen_game/SYR/SYR3_hard.JPG",
+        "harder": "/kennzeichen_game/SYR/SYR3_harder.JPG",
+        "solution": "/kennzeichen_game/SYR/SYR3_solution.JPG"
       }
     },
     {

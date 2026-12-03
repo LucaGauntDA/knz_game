@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { CountryInfo, COUNTRIES, COUNTRY_BY_OVAL } from '../data/countries';
 import { FlagIcon } from './FlagIcon';
@@ -12,12 +12,16 @@ interface GalleryViewProps {
 
 export const GalleryView: React.FC<GalleryViewProps> = ({ plates, onSelectCountry }) => {
   const [showInfoModal, setShowInfoModal] = useState(false);
+  const [searchQuery, setSearchQuery] = useState('');
+  const searchTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const containerRef = useRef<HTMLDivElement | null>(null);
+  const itemRefs = useRef<Record<string, HTMLButtonElement | null>>({});
 
   // Determine all countries that have plates in the game
   const availableOvals = new Set(plates.map((p) => p.oval.toUpperCase()));
 
   const allCountries: CountryInfo[] = Array.from(availableOvals)
-    .map((oval) => COUNTRY_BY_OVAL[oval] || { oval, code: oval.slice(0, 2), nameDe: oval })
+    .map((oval) => COUNTRY_BY_OVAL[oval] || { oval, code: oval.slice(0, 2), nameDe: oval, nameEn: oval })
     .sort((a, b) => a.nameDe.localeCompare(b.nameDe, 'de'));
 
   // Custom flags (territories with custom flag url, like Alderney GBA)
@@ -25,33 +29,109 @@ export const GalleryView: React.FC<GalleryViewProps> = ({ plates, onSelectCountr
     (c) => c.customFlagUrl || c.oval.toUpperCase() === 'GBA'
   );
 
+  // Handle keyboard typing for instant search without search bar
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      // Don't capture when info modal is open
+      if (showInfoModal) return;
+      // Ignore special keys like Control, Alt, Meta, Tab, Escape, F1-F12, etc.
+      if (e.key.length !== 1 || e.ctrlKey || e.altKey || e.metaKey) {
+        if (e.key === 'Backspace') {
+          setSearchQuery((prev) => {
+            const next = prev.slice(0, -1);
+            if (searchTimeoutRef.current) clearTimeout(searchTimeoutRef.current);
+            if (next.length > 0) {
+              searchTimeoutRef.current = setTimeout(() => setSearchQuery(''), 2500);
+            }
+            return next;
+          });
+        }
+        return;
+      }
+
+      const char = e.key.toLowerCase();
+      setSearchQuery((prev) => {
+        const next = prev + char;
+        if (searchTimeoutRef.current) clearTimeout(searchTimeoutRef.current);
+        searchTimeoutRef.current = setTimeout(() => {
+          setSearchQuery('');
+        }, 2500);
+
+        // Find best matching country
+        const match = allCountries.find(
+          (c) =>
+            c.nameDe.toLowerCase().startsWith(next) ||
+            c.nameEn?.toLowerCase().startsWith(next) ||
+            c.oval.toLowerCase().startsWith(next)
+        );
+
+        if (match && itemRefs.current[match.oval]) {
+          itemRefs.current[match.oval]?.scrollIntoView({
+            behavior: 'smooth',
+            block: 'center',
+          });
+        }
+
+        return next;
+      });
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      if (searchTimeoutRef.current) clearTimeout(searchTimeoutRef.current);
+    };
+  }, [allCountries, showInfoModal]);
+
+  const matchesSearch = (name: string, oval: string) => {
+    if (!searchQuery) return true;
+    const q = searchQuery.toLowerCase();
+    return name.toLowerCase().includes(q) || oval.toLowerCase().includes(q);
+  };
+
   return (
-    <div className="w-full h-dvh bg-[#0a0c10] text-slate-100 flex flex-col overflow-hidden antialiased font-sans select-none">
+    <div className="w-full h-dvh bg-[#0a0c10] text-slate-100 flex flex-col overflow-hidden antialiased font-sans select-none relative">
+      {/* Search HUD feedback overlay */}
+      {searchQuery && (
+        <div className="absolute top-4 right-6 z-40 bg-sky-500/20 border border-sky-400/40 backdrop-blur-md px-4 py-2 rounded-2xl text-sky-200 font-mono text-sm shadow-xl flex items-center gap-2">
+          <span className="text-xs uppercase tracking-wider text-slate-400">Search:</span>
+          <span className="font-bold">{searchQuery}</span>
+        </div>
+      )}
+
       {/* Scrollable container */}
-      <div className="flex-1 w-full overflow-y-auto">
+      <div ref={containerRef} className="flex-1 w-full overflow-y-auto">
         {/* Main Plates Gallery */}
         <div className="px-4 sm:px-8 py-6 sm:py-10 max-w-4xl mx-auto">
           <div className="grid grid-cols-4 gap-y-6 sm:gap-y-8 md:gap-y-10 gap-x-4 sm:gap-x-6 md:gap-x-8 items-center justify-items-center">
-            {allCountries.map((country) => (
-              <motion.button
-                key={country.oval}
-                type="button"
-                onClick={() => onSelectCountry(country.oval)}
-                whileTap={{ scale: 0.88 }}
-                whileHover={{ scale: 1.15 }}
-                className="relative aspect-[3/2] w-full flex items-center justify-center p-0 m-0 bg-transparent border-0 outline-none focus:outline-none transition-all duration-150 cursor-pointer hover:drop-shadow-[0_8px_20px_rgba(255,255,255,0.25)]"
-                title={`${country.nameDe} (${country.oval})`}
-                aria-label={`${country.nameDe} (${country.oval})`}
-              >
-                <div className="w-full h-full flex items-center justify-center pointer-events-none">
-                  <FlagIcon oval={country.oval} className="w-full h-full" />
-                </div>
-              </motion.button>
-            ))}
+            {allCountries.map((country) => {
+              const isMatch = matchesSearch(country.nameDe, country.oval) || matchesSearch(country.nameEn || '', country.oval);
+              const isDimmed = searchQuery && !isMatch;
+
+              return (
+                <motion.button
+                  ref={(el) => {
+                    itemRefs.current[country.oval] = el;
+                  }}
+                  key={country.oval}
+                  type="button"
+                  onClick={() => onSelectCountry(country.oval)}
+                  whileTap={{ scale: 0.88 }}
+                  whileHover={{ scale: 1.15 }}
+                  className={`relative aspect-[3/2] w-full flex items-center justify-center p-0 m-0 bg-transparent border-0 outline-none focus:outline-none transition-all duration-200 cursor-pointer ${
+                    isDimmed ? 'opacity-20 grayscale' : 'opacity-100 hover:drop-shadow-[0_8px_20px_rgba(255,255,255,0.25)]'
+                  }`}
+                  title={`${country.nameDe} (${country.oval})`}
+                  aria-label={`${country.nameDe} (${country.oval})`}
+                >
+                  <div className="w-full h-full flex items-center justify-center pointer-events-none">
+                    <FlagIcon oval={country.oval} className="w-full h-full" />
+                  </div>
+                </motion.button>
+              );
+            })}
           </div>
         </div>
-
-
 
         {/* Custom Flags Section */}
         <div className="w-full bg-[#0a0c10] px-4 sm:px-8 pb-16">
@@ -69,28 +149,34 @@ export const GalleryView: React.FC<GalleryViewProps> = ({ plates, onSelectCountr
                     {countryInfo.nameDe} (Subdivisions)
                   </h3>
                   <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 gap-6 items-center justify-items-center">
-                    {config.allPool.map((sub: Subdivision) => (
-                      <div
-                        key={`flag-item-${oval}-${sub.code}`}
-                        className="flex flex-col items-center justify-center gap-2 p-2 w-full max-w-[130px]"
-                      >
-                        <div className="w-full aspect-[3/2] flex items-center justify-center overflow-hidden bg-transparent">
-                          <img
-                            src={sub.flagUrl || '/flags/no_flag_yet.jpeg'}
-                            alt={`Flagge ${sub.nameDe}`}
-                            decoding="async"
-                            onError={(e) => {
-                              (e.currentTarget as HTMLImageElement).src = '/flags/no_flag_yet.jpeg';
-                            }}
-                            className="w-full h-full object-contain p-0.5 drop-shadow"
-                            draggable={false}
-                          />
+                    {config.allPool.map((sub: Subdivision) => {
+                      const isMatch = matchesSearch(sub.nameDe, sub.code);
+                      const isDimmed = searchQuery && !isMatch;
+                      return (
+                        <div
+                          key={`flag-item-${oval}-${sub.code}`}
+                          className={`flex flex-col items-center justify-center gap-2 p-2 w-full max-w-[130px] transition-opacity duration-200 ${
+                            isDimmed ? 'opacity-20 grayscale' : 'opacity-100'
+                          }`}
+                        >
+                          <div className="w-full aspect-[3/2] flex items-center justify-center overflow-hidden bg-transparent">
+                            <img
+                              src={sub.flagUrl || '/flags/no_flag_yet.jpeg'}
+                              alt={`Flagge ${sub.nameDe}`}
+                              decoding="async"
+                              onError={(e) => {
+                                (e.currentTarget as HTMLImageElement).src = '/flags/no_flag_yet.jpeg';
+                              }}
+                              className="w-full h-full object-contain p-0.5 drop-shadow"
+                              draggable={false}
+                            />
+                          </div>
+                          <span className="text-[11px] sm:text-xs font-semibold text-slate-300 text-center truncate w-full">
+                            {sub.nameDe}
+                          </span>
                         </div>
-                        <span className="text-[11px] sm:text-xs font-semibold text-slate-300 text-center truncate w-full">
-                          {sub.nameDe}
-                        </span>
-                      </div>
-                    ))}
+                      );
+                    })}
                   </div>
                 </div>
               );
@@ -103,19 +189,25 @@ export const GalleryView: React.FC<GalleryViewProps> = ({ plates, onSelectCountr
                   Custom Flags
                 </h3>
                 <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 gap-6 items-center justify-items-center">
-                  {customFlagCountries.map((country) => (
-                    <div
-                      key={`custom-flag-${country.oval}`}
-                      className="flex flex-col items-center justify-center gap-2 p-2 w-full max-w-[130px]"
-                    >
-                      <div className="w-full aspect-[3/2] flex items-center justify-center overflow-hidden bg-transparent">
-                        <FlagIcon oval={country.oval} className="w-full h-full p-0.5" />
+                  {customFlagCountries.map((country) => {
+                    const isMatch = matchesSearch(country.nameDe, country.oval) || matchesSearch(country.nameEn || '', country.oval);
+                    const isDimmed = searchQuery && !isMatch;
+                    return (
+                      <div
+                        key={`custom-flag-${country.oval}`}
+                        className={`flex flex-col items-center justify-center gap-2 p-2 w-full max-w-[130px] transition-opacity duration-200 ${
+                          isDimmed ? 'opacity-20 grayscale' : 'opacity-100'
+                        }`}
+                      >
+                        <div className="w-full aspect-[3/2] flex items-center justify-center overflow-hidden bg-transparent">
+                          <FlagIcon oval={country.oval} className="w-full h-full p-0.5" />
+                        </div>
+                        <span className="text-[11px] sm:text-xs font-semibold text-slate-300 text-center truncate w-full">
+                          {country.nameDe}
+                        </span>
                       </div>
-                      <span className="text-[11px] sm:text-xs font-semibold text-slate-300 text-center truncate w-full">
-                        {country.nameDe}
-                      </span>
-                    </div>
-                  ))}
+                    );
+                  })}
                 </div>
               </div>
             )}

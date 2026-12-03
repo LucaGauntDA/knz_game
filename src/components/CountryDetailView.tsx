@@ -19,8 +19,8 @@ export const CountryDetailView: React.FC<CountryDetailViewProps> = ({
   plates,
   onBackToGallery,
 }) => {
-  // State: toggle header between Country Name and Country Code
-  const [showCountryCode, setShowCountryCode] = useState<boolean>(false);
+  // State: toggle header between German name (0), English name (1), and Country Code (2)
+  const [showCountryCode, setShowCountryCode] = useState<number>(0);
 
   // State: toggle all captions between difficulty name ("easy", "hard", "very hard", "solution") and filename without .jpg
   const [showFilenames, setShowFilenames] = useState<boolean>(false);
@@ -79,12 +79,31 @@ export const CountryDetailView: React.FC<CountryDetailViewProps> = ({
 
               <motion.button
                 type="button"
-                onClick={() => setShowCountryCode((prev) => !prev)}
+                onClick={() => {
+                  setShowCountryCode((prev) => {
+                    if (prev === 0) return 1; // English
+                    if (prev === 1) return 2; // Code
+                    return 0; // German
+                  });
+                }}
                 whileTap={{ scale: 0.96 }}
-                className="text-2xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white hover:text-slate-200 transition-colors cursor-pointer bg-transparent border-0 outline-none p-0 select-none text-left"
-                title="Klicken zum Umschalten zwischen Ländername und Ländercode"
+                className="text-2xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white hover:text-slate-200 transition-colors cursor-pointer bg-transparent border-0 outline-none p-0 select-none text-left flex flex-col items-start gap-1"
+                title="Klicken zum Umschalten zwischen Deutsch, Englisch und Ländercode"
               >
-                {showCountryCode ? country.oval : country.nameDe}
+                <span>
+                  {showCountryCode === 0
+                    ? country.nameDe
+                    : showCountryCode === 1
+                    ? country.nameEn
+                    : country.oval}
+                </span>
+                <span className="text-[11px] sm:text-xs font-mono font-normal text-slate-400">
+                  {showCountryCode === 0
+                    ? `EN: ${country.nameEn} • Code: ${country.oval}`
+                    : showCountryCode === 1
+                    ? `Code: ${country.oval} • DE: ${country.nameDe}`
+                    : `DE: ${country.nameDe} • EN: ${country.nameEn}`}
+                </span>
               </motion.button>
             </div>
 
