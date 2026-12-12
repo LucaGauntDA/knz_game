@@ -148,6 +148,7 @@ export const COUNTRIES: CountryInfo[] = [
   { oval: 'KP', code: 'KP', nameDe: 'Nordkorea', nameEn: 'North Korea' },
   { oval: 'SYR', code: 'SY', nameDe: 'Syrien', nameEn: 'Syria' },
   { oval: 'ROU', code: 'UY', nameDe: 'Uruguay', nameEn: 'Uruguay' },
+  { oval: 'AFG', code: 'AF', nameDe: 'Afghanistan', nameEn: 'Afghanistan' },
 ];
 
 export const COUNTRY_BY_OVAL: Record<string, CountryInfo> = Object.fromEntries(

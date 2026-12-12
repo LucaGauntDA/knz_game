@@ -10,6 +10,44 @@ interface GalleryViewProps {
   onSelectCountry: (code: string) => void;
 }
 
+// Map approximate bounding box regions on the world map (percentages 0..100 for x, y)
+// Format: oval: { xMin, xMax, yMin, yMax }
+const COUNTRY_MAP_REGIONS: Record<string, { xMin: number; xMax: number; yMin: number; yMax: number }> = {
+  D: { xMin: 50, xMax: 54, yMin: 18, yMax: 26 },
+  A: { xMin: 52, xMax: 55, yMin: 23, yMax: 28 },
+  CH: { xMin: 50, xMax: 52, yMin: 24, yMax: 28 },
+  I: { xMin: 51, xMax: 55, yMin: 25, yMax: 35 },
+  F: { xMin: 47, xMax: 51, yMin: 22, yMax: 30 },
+  NL: { xMin: 48, xMax: 50, yMin: 18, yMax: 21 },
+  B: { xMin: 48, xMax: 50, yMin: 21, yMax: 23 },
+  DK: { xMin: 50, xMax: 53, yMin: 15, yMax: 19 },
+  S: { xMin: 52, xMax: 57, yMin: 8, yMax: 18 },
+  PL: { xMin: 54, xMax: 58, yMin: 17, yMax: 23 },
+  CZ: { xMin: 54, xMax: 57, yMin: 21, yMax: 25 },
+  SK: { xMin: 56, xMax: 59, yMin: 22, yMax: 25 },
+  SLO: { xMin: 54, xMax: 56, yMin: 25, yMax: 27 },
+  HR: { xMin: 55, xMax: 58, yMin: 25, yMax: 30 },
+  SRB: { xMin: 57, xMax: 60, yMin: 25, yMax: 30 },
+  H: { xMin: 57, xMax: 60, yMin: 22, yMax: 26 },
+  RO: { xMin: 59, xMax: 64, yMin: 22, yMax: 28 },
+  GR: { xMin: 58, xMax: 62, yMin: 29, yMax: 35 },
+  TR: { xMin: 62, xMax: 70, yMin: 27, yMax: 34 },
+  E: { xMin: 44, xMax: 50, yMin: 28, yMax: 36 },
+  FIN: { xMin: 56, xMax: 62, yMin: 7, yMax: 16 },
+  J: { xMin: 84, xMax: 89, yMin: 24, yMax: 34 },
+  RKS: { xMin: 57, xMax: 59, yMin: 27, yMax: 30 },
+  USA: { xMin: 12, xMax: 26, yMin: 20, yMax: 38 },
+  CDN: { xMin: 12, xMax: 31, yMin: 8, yMax: 24 },
+  MEX: { xMin: 15, xMax: 24, yMin: 35, yMax: 46 },
+  AUS: { xMin: 78, xMax: 88, yMin: 60, yMax: 82 },
+  BR: { xMin: 30, xMax: 39, yMin: 55, yMax: 78 },
+  RUS: { xMin: 56, xMax: 88, yMin: 8, yMax: 28 },
+  CHN: { xMin: 71, xMax: 84, yMin: 24, yMax: 42 },
+  IND: { xMin: 69, xMax: 76, yMin: 35, yMax: 48 },
+  GB: { xMin: 45, xMax: 48, yMin: 18, yMax: 24 },
+  UK: { xMin: 45, xMax: 48, yMin: 18, yMax: 24 },
+};
+
 export const GalleryView: React.FC<GalleryViewProps> = ({ plates, onSelectCountry }) => {
   const [showInfoModal, setShowInfoModal] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
@@ -32,9 +70,8 @@ export const GalleryView: React.FC<GalleryViewProps> = ({ plates, onSelectCountr
   // Handle keyboard typing for instant search without search bar
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      // Don't capture when info modal is open
+      // Don't capture when modals are open
       if (showInfoModal) return;
-      // Ignore special keys like Control, Alt, Meta, Tab, Escape, F1-F12, etc.
       if (e.key.length !== 1 || e.ctrlKey || e.altKey || e.metaKey) {
         if (e.key === 'Backspace') {
           setSearchQuery((prev) => {
@@ -211,6 +248,21 @@ export const GalleryView: React.FC<GalleryViewProps> = ({ plates, onSelectCountr
                 </div>
               </div>
             )}
+
+            {/* Uploaded IMG_7808 Image Section (Non-interactive) */}
+            <div className="w-full mb-12 flex flex-col items-center">
+              <div className="w-full max-w-2xl flex items-center justify-center bg-transparent">
+                <img
+                  src="/assets/aistudio/img_7808.jpeg"
+                  onError={(e) => {
+                    (e.currentTarget as HTMLImageElement).src = '/assets/aistudio/IMG_7808.jpeg';
+                  }}
+                  alt="IMG 7808"
+                  className="w-full h-auto object-contain select-none drop-shadow-md rounded-lg pointer-events-none"
+                  draggable={false}
+                />
+              </div>
+            </div>
 
             {/* Info Symbol & Section at the bottom */}
             <div className="w-full flex justify-end mt-8">

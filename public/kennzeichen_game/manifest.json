@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-03T20:22:00.084Z",
+  "generatedAt": "2026-12-12T22:01:52.957Z",
   "plates": [
     {
       "oval": "A",
@@ -11,6 +11,16 @@
         "hard": "/kennzeichen_game/A/A1_hard.JPG",
         "harder": "/kennzeichen_game/A/A1_harder.JPG",
         "solution": "/kennzeichen_game/A/A1_solution.JPG"
+      }
+    },
+    {
+      "oval": "AFG",
+      "number": 1,
+      "countryName": "AFG",
+      "stages": {
+        "easy": "/kennzeichen_game/AFG/AFG1_easy.JPG",
+        "hard": "/kennzeichen_game/AFG/AFG1_hard.JPG",
+        "solution": "/kennzeichen_game/AFG/AFG1_solution.JPG"
       }
     },
     {
@@ -864,6 +874,14 @@
     },
     {
       "oval": "D",
+      "number": 8,
+      "countryName": "Deutschland",
+      "stages": {
+        "solution": "/kennzeichen_game/D/D8_solution.jpg"
+      }
+    },
+    {
+      "oval": "D",
       "number": 9,
       "countryName": "Deutschland",
       "stages": {
@@ -1100,6 +1118,91 @@
     },
     {
       "oval": "I",
+      "number": 10,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I10_easy.JPG",
+        "hard": "/kennzeichen_game/I/I10_hard.JPG",
+        "solution": "/kennzeichen_game/I/I10_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 11,
+      "countryName": "Italien",
+      "stages": {
+        "solution": "/kennzeichen_game/I/I11_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 12,
+      "countryName": "Italien",
+      "stages": {
+        "solution": "/kennzeichen_game/I/I12_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 13,
+      "countryName": "Italien",
+      "stages": {
+        "solution": "/kennzeichen_game/I/I13_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 14,
+      "countryName": "Italien",
+      "stages": {
+        "solution": "/kennzeichen_game/I/I14_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 15,
+      "countryName": "Italien",
+      "stages": {
+        "solution": "/kennzeichen_game/I/I15_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 16,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I16_easy.JPG",
+        "solution": "/kennzeichen_game/I/I16_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 17,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I17_easy.JPG",
+        "solution": "/kennzeichen_game/I/I17_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 18,
+      "countryName": "Italien",
+      "stages": {
+        "hard": "/kennzeichen_game/I/I18_hard.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 19,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I19_easy.JPG",
+        "solution": "/kennzeichen_game/I/I19_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
       "number": 1,
       "countryName": "Italien",
       "stages": {
@@ -1110,12 +1213,200 @@
     },
     {
       "oval": "I",
+      "number": 20,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I20_easy.JPG",
+        "solution": "/kennzeichen_game/I/I20_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 21,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I21_easy.JPG",
+        "hard": "/kennzeichen_game/I/I21_hard.JPG",
+        "harder": "/kennzeichen_game/I/I21_harder.JPG",
+        "solution": "/kennzeichen_game/I/I21_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 22,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I22_easy.JPG",
+        "solution": "/kennzeichen_game/I/I22_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 23,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I23_easy.JPG",
+        "solution": "/kennzeichen_game/I/I23_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 24,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I24_easy.JPG",
+        "solution": "/kennzeichen_game/I/I24_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 25,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I25_easy.JPG",
+        "solution": "/kennzeichen_game/I/I25_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 26,
+      "countryName": "Italien",
+      "stages": {
+        "solution": "/kennzeichen_game/I/I26_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 27,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I27_easy.JPG",
+        "hard": "/kennzeichen_game/I/I27_hard.JPG",
+        "solution": "/kennzeichen_game/I/I27_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 28,
+      "countryName": "Italien",
+      "stages": {
+        "solution": "/kennzeichen_game/I/I28_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 29,
+      "countryName": "Italien",
+      "stages": {
+        "solution": "/kennzeichen_game/I/I29_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
       "number": 2,
       "countryName": "Italien",
       "stages": {
         "easy": "/kennzeichen_game/I/I2_easy.JPG",
         "hard": "/kennzeichen_game/I/I2_hard.JPG",
         "solution": "/kennzeichen_game/I/I2_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 30,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I30_easy.JPG",
+        "hard": "/kennzeichen_game/I/I30_hard.JPG",
+        "solution": "/kennzeichen_game/I/I30_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 31,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I31_easy.JPG",
+        "hard": "/kennzeichen_game/I/I31_hard.JPG",
+        "solution": "/kennzeichen_game/I/I31_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 32,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I32_easy.JPG",
+        "hard": "/kennzeichen_game/I/I32_hard.JPG",
+        "solution": "/kennzeichen_game/I/I32_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 33,
+      "countryName": "Italien",
+      "stages": {
+        "harder": "/kennzeichen_game/I/I33_harder.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 3,
+      "countryName": "Italien",
+      "stages": {
+        "solution": "/kennzeichen_game/I/I3_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 4,
+      "countryName": "Italien",
+      "stages": {
+        "solution": "/kennzeichen_game/I/I4_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 5,
+      "countryName": "Italien",
+      "stages": {
+        "solution": "/kennzeichen_game/I/I5_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 6,
+      "countryName": "Italien",
+      "stages": {
+        "solution": "/kennzeichen_game/I/I6_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 7,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I7_easy.JPG",
+        "solution": "/kennzeichen_game/I/I7_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 8,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I8_easy.JPG",
+        "solution": "/kennzeichen_game/I/I8_solution.JPG"
+      }
+    },
+    {
+      "oval": "I",
+      "number": 9,
+      "countryName": "Italien",
+      "stages": {
+        "easy": "/kennzeichen_game/I/I9_easy.JPG",
+        "hard": "/kennzeichen_game/I/I9_hard.JPG",
+        "solution": "/kennzeichen_game/I/I9_solution.JPG"
       }
     },
     {
@@ -1920,12 +2211,106 @@
     },
     {
       "oval": "UA",
+      "number": 10,
+      "countryName": "Ukraine",
+      "stages": {
+        "easy": "/kennzeichen_game/UA/UA10_easy.JPG",
+        "solution": "/kennzeichen_game/UA/UA10_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 11,
+      "countryName": "Ukraine",
+      "stages": {
+        "easy": "/kennzeichen_game/UA/UA11_easy.JPG",
+        "hard": "/kennzeichen_game/UA/UA11_hard.JPG",
+        "harder": "/kennzeichen_game/UA/UA11_harder.JPG",
+        "solution": "/kennzeichen_game/UA/UA11_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 12,
+      "countryName": "Ukraine",
+      "stages": {
+        "solution": "/kennzeichen_game/UA/UA12_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 13,
+      "countryName": "Ukraine",
+      "stages": {
+        "solution": "/kennzeichen_game/UA/UA13_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 14,
+      "countryName": "Ukraine",
+      "stages": {
+        "easy": "/kennzeichen_game/UA/UA14_easy.JPG",
+        "hard": "/kennzeichen_game/UA/UA14_hard.JPG",
+        "solution": "/kennzeichen_game/UA/UA14_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 15,
+      "countryName": "Ukraine",
+      "stages": {
+        "easy": "/kennzeichen_game/UA/UA15_easy.JPG",
+        "hard": "/kennzeichen_game/UA/UA15_hard.JPG",
+        "solution": "/kennzeichen_game/UA/UA15_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 16,
+      "countryName": "Ukraine",
+      "stages": {
+        "easy": "/kennzeichen_game/UA/UA16_easy.JPG",
+        "hard": "/kennzeichen_game/UA/UA16_hard.JPG",
+        "solution": "/kennzeichen_game/UA/UA16_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 17,
+      "countryName": "Ukraine",
+      "stages": {
+        "easy": "/kennzeichen_game/UA/UA17_easy.JPG",
+        "solution": "/kennzeichen_game/UA/UA17_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 18,
+      "countryName": "Ukraine",
+      "stages": {
+        "easy": "/kennzeichen_game/UA/UA18_easy.JPG",
+        "hard": "/kennzeichen_game/UA/UA18_hard.JPG",
+        "solution": "/kennzeichen_game/UA/UA18_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 19,
+      "countryName": "Ukraine",
+      "stages": {
+        "easy": "/kennzeichen_game/UA/UA19_easy.JPG",
+        "solution": "/kennzeichen_game/UA/UA19_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
       "number": 1,
       "countryName": "Ukraine",
       "stages": {
         "easy": "/kennzeichen_game/UA/UA1_easy.JPG",
-        "solution": "/kennzeichen_game/UA/UA1_solution.JPG",
-        "hard": "/kennzeichen_game/UA/UA_hard.JPG"
+        "hard": "/kennzeichen_game/UA/UA_hard.JPG",
+        "solution": "/kennzeichen_game/UA/UA1_solution.JPG"
       }
     },
     {
@@ -1944,6 +2329,60 @@
       "stages": {
         "easy": "/kennzeichen_game/UA/UA3_easy.JPG",
         "solution": "/kennzeichen_game/UA/UA3_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 4,
+      "countryName": "Ukraine",
+      "stages": {
+        "easy": "/kennzeichen_game/UA/UA4_easy.JPG",
+        "hard": "/kennzeichen_game/UA/UA4_hard.JPG",
+        "harder": "/kennzeichen_game/UA/UA4_harder.JPG",
+        "solution": "/kennzeichen_game/UA/UA4_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 5,
+      "countryName": "Ukraine",
+      "stages": {
+        "solution": "/kennzeichen_game/UA/UA5_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 6,
+      "countryName": "Ukraine",
+      "stages": {
+        "solution": "/kennzeichen_game/UA/UA6_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 7,
+      "countryName": "Ukraine",
+      "stages": {
+        "easy": "/kennzeichen_game/UA/UA7_easy.JPG",
+        "hard": "/kennzeichen_game/UA/UA7_hard.JPG",
+        "solution": "/kennzeichen_game/UA/UA7_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 8,
+      "countryName": "Ukraine",
+      "stages": {
+        "solution": "/kennzeichen_game/UA/UA8_solution.JPG"
+      }
+    },
+    {
+      "oval": "UA",
+      "number": 9,
+      "countryName": "Ukraine",
+      "stages": {
+        "easy": "/kennzeichen_game/UA/UA9_easy.JPG",
+        "solution": "/kennzeichen_game/UA/UA9_solution.JPG"
       }
     },
     {
