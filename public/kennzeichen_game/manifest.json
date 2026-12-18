@@ -1,7 +1,59 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-12T22:01:52.957Z",
+  "generatedAt": "2026-12-18T21:27:48.055Z",
   "plates": [
+    {
+      "oval": "A",
+      "number": 10,
+      "countryName": "Österreich",
+      "stages": {
+        "easy": "/kennzeichen_game/A/A10_easy.JPG",
+        "solution": "/kennzeichen_game/A/A10_solution.JPG"
+      }
+    },
+    {
+      "oval": "A",
+      "number": 11,
+      "countryName": "Österreich",
+      "stages": {
+        "easy": "/kennzeichen_game/A/A11_easy.JPG",
+        "hard": "/kennzeichen_game/A/A11_hard.JPG",
+        "solution": "/kennzeichen_game/A/A11_solution.JPG"
+      }
+    },
+    {
+      "oval": "A",
+      "number": 12,
+      "countryName": "Österreich",
+      "stages": {
+        "easy": "/kennzeichen_game/A/A12_easy.JPG",
+        "solution": "/kennzeichen_game/A/A12_solution.JPG"
+      }
+    },
+    {
+      "oval": "A",
+      "number": 13,
+      "countryName": "Österreich",
+      "stages": {
+        "solution": "/kennzeichen_game/A/A13_solution.JPG"
+      }
+    },
+    {
+      "oval": "A",
+      "number": 14,
+      "countryName": "Österreich",
+      "stages": {
+        "solution": "/kennzeichen_game/A/A14_solution.JPG"
+      }
+    },
+    {
+      "oval": "A",
+      "number": 15,
+      "countryName": "Österreich",
+      "stages": {
+        "solution": "/kennzeichen_game/A/A15_solution.JPG"
+      }
+    },
     {
       "oval": "A",
       "number": 1,
@@ -11,6 +63,90 @@
         "hard": "/kennzeichen_game/A/A1_hard.JPG",
         "harder": "/kennzeichen_game/A/A1_harder.JPG",
         "solution": "/kennzeichen_game/A/A1_solution.JPG"
+      }
+    },
+    {
+      "oval": "A",
+      "number": 2,
+      "countryName": "Österreich",
+      "stages": {
+        "easy": "/kennzeichen_game/A/A2_easy.JPG",
+        "hard": "/kennzeichen_game/A/A2_hard.JPG",
+        "harder": "/kennzeichen_game/A/A2_harder.JPG",
+        "solution": "/kennzeichen_game/A/A2_solution.JPG"
+      }
+    },
+    {
+      "oval": "A",
+      "number": 3,
+      "countryName": "Österreich",
+      "stages": {
+        "easy": "/kennzeichen_game/A/A3_easy.JPG",
+        "hard": "/kennzeichen_game/A/A3_hard.JPG",
+        "solution": "/kennzeichen_game/A/A3_solution.JPG"
+      }
+    },
+    {
+      "oval": "A",
+      "number": 4,
+      "countryName": "Österreich",
+      "stages": {
+        "easy": "/kennzeichen_game/A/A4_easy.JPG",
+        "hard": "/kennzeichen_game/A/A4_hard.JPG",
+        "solution": "/kennzeichen_game/A/A4_solution.JPG"
+      }
+    },
+    {
+      "oval": "A",
+      "number": 5,
+      "countryName": "Österreich",
+      "stages": {
+        "easy": "/kennzeichen_game/A/A5_easy.JPG",
+        "hard": "/kennzeichen_game/A/A5_hard.JPG",
+        "solution": "/kennzeichen_game/A/A5_solution.JPG"
+      }
+    },
+    {
+      "oval": "A",
+      "number": 6,
+      "countryName": "Österreich",
+      "stages": {
+        "easy": "/kennzeichen_game/A/A6_easy.JPG",
+        "hard": "/kennzeichen_game/A/A6_hard.JPG",
+        "solution": "/kennzeichen_game/A/A6_solution.JPG"
+      }
+    },
+    {
+      "oval": "A",
+      "number": 7,
+      "countryName": "Österreich",
+      "stages": {
+        "easy": "/kennzeichen_game/A/A7_easy.JPG",
+        "hard": "/kennzeichen_game/A/A7_hard.JPG",
+        "harder": "/kennzeichen_game/A/A7_harder.JPG",
+        "solution": "/kennzeichen_game/A/A7_solution.JPG"
+      }
+    },
+    {
+      "oval": "A",
+      "number": 8,
+      "countryName": "Österreich",
+      "stages": {
+        "easy": "/kennzeichen_game/A/A8_easy.JPG",
+        "hard": "/kennzeichen_game/A/A8_hard.JPG",
+        "harder": "/kennzeichen_game/A/A8_harder.JPG",
+        "solution": "/kennzeichen_game/A/A8_solution.JPG"
+      }
+    },
+    {
+      "oval": "A",
+      "number": 9,
+      "countryName": "Österreich",
+      "stages": {
+        "easy": "/kennzeichen_game/A/A9_easy.JPG",
+        "hard": "/kennzeichen_game/A/A9_hard.JPG",
+        "harder": "/kennzeichen_game/A/A9_harder.JPG",
+        "solution": "/kennzeichen_game/A/A9_solution.JPG"
       }
     },
     {
@@ -615,6 +751,57 @@
     },
     {
       "oval": "CH",
+      "number": 10,
+      "countryName": "Schweiz",
+      "stages": {
+        "solution": "/kennzeichen_game/CH/CH10_solution.JPG"
+      }
+    },
+    {
+      "oval": "CH",
+      "number": 11,
+      "countryName": "Schweiz",
+      "stages": {
+        "solution": "/kennzeichen_game/CH/CH11_solution.JPG"
+      }
+    },
+    {
+      "oval": "CH",
+      "number": 12,
+      "countryName": "Schweiz",
+      "stages": {
+        "solution": "/kennzeichen_game/CH/CH12_solution.JPG"
+      }
+    },
+    {
+      "oval": "CH",
+      "number": 13,
+      "countryName": "Schweiz",
+      "stages": {
+        "easy": "/kennzeichen_game/CH/CH13_easy.JPG",
+        "hard": "/kennzeichen_game/CH/CH13_hard.JPG",
+        "solution": "/kennzeichen_game/CH/CH13_solution.JPG"
+      }
+    },
+    {
+      "oval": "CH",
+      "number": 14,
+      "countryName": "Schweiz",
+      "stages": {
+        "easy": "/kennzeichen_game/CH/CH14_easy.JPG",
+        "solution": "/kennzeichen_game/CH/CH14_solution.JPG"
+      }
+    },
+    {
+      "oval": "CH",
+      "number": 15,
+      "countryName": "Schweiz",
+      "stages": {
+        "hard": "/kennzeichen_game/CH/CH15_hard.JPG"
+      }
+    },
+    {
+      "oval": "CH",
       "number": 1,
       "countryName": "Schweiz",
       "stages": {
@@ -622,6 +809,71 @@
         "hard": "/kennzeichen_game/CH/CH1_hard.JPG",
         "harder": "/kennzeichen_game/CH/CH1_harder.JPG",
         "solution": "/kennzeichen_game/CH/CH1_solution.JPG"
+      }
+    },
+    {
+      "oval": "CH",
+      "number": 2,
+      "countryName": "Schweiz",
+      "stages": {
+        "solution": "/kennzeichen_game/CH/CH2_solution.JPG"
+      }
+    },
+    {
+      "oval": "CH",
+      "number": 3,
+      "countryName": "Schweiz",
+      "stages": {
+        "easy": "/kennzeichen_game/CH/CH3_easy.JPG",
+        "hard": "/kennzeichen_game/CH/CH3_hard.JPG",
+        "solution": "/kennzeichen_game/CH/CH3_solution.JPG"
+      }
+    },
+    {
+      "oval": "CH",
+      "number": 4,
+      "countryName": "Schweiz",
+      "stages": {
+        "easy": "/kennzeichen_game/CH/CH4_easy.JPG",
+        "hard": "/kennzeichen_game/CH/CH4_hard.JPG",
+        "solution": "/kennzeichen_game/CH/CH4_solution.JPG"
+      }
+    },
+    {
+      "oval": "CH",
+      "number": 5,
+      "countryName": "Schweiz",
+      "stages": {
+        "easy": "/kennzeichen_game/CH/CH5_easy.JPG",
+        "hard": "/kennzeichen_game/CH/CH5_hard.JPG",
+        "solution": "/kennzeichen_game/CH/CH5_solution.JPG"
+      }
+    },
+    {
+      "oval": "CH",
+      "number": 7,
+      "countryName": "Schweiz",
+      "stages": {
+        "easy": "/kennzeichen_game/CH/CH7_easy.JPG",
+        "hard": "/kennzeichen_game/CH/CH7_hard.JPG",
+        "solution": "/kennzeichen_game/CH/CH7_solution.JPG"
+      }
+    },
+    {
+      "oval": "CH",
+      "number": 8,
+      "countryName": "Schweiz",
+      "stages": {
+        "solution": "/kennzeichen_game/CH/CH8_solution.JPG"
+      }
+    },
+    {
+      "oval": "CH",
+      "number": 9,
+      "countryName": "Schweiz",
+      "stages": {
+        "easy": "/kennzeichen_game/CH/CH9_easy.JPG",
+        "solution": "/kennzeichen_game/CH/CH9_solution.JPG"
       }
     },
     {
@@ -962,12 +1214,157 @@
     },
     {
       "oval": "F",
+      "number": 10,
+      "countryName": "Frankreich",
+      "stages": {
+        "easy": "/kennzeichen_game/F/F10_easy.JPG",
+        "solution": "/kennzeichen_game/F/F10_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 11,
+      "countryName": "Frankreich",
+      "stages": {
+        "solution": "/kennzeichen_game/F/F11_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 12,
+      "countryName": "Frankreich",
+      "stages": {
+        "easy": "/kennzeichen_game/F/F12_easy.JPG",
+        "hard": "/kennzeichen_game/F/F12_hard.JPG",
+        "solution": "/kennzeichen_game/F/F12_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 13,
+      "countryName": "Frankreich",
+      "stages": {
+        "solution": "/kennzeichen_game/F/F13_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 14,
+      "countryName": "Frankreich",
+      "stages": {
+        "easy": "/kennzeichen_game/F/F14_easy.JPG",
+        "hard": "/kennzeichen_game/F/F14_hard.JPG",
+        "solution": "/kennzeichen_game/F/F14_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 15,
+      "countryName": "Frankreich",
+      "stages": {
+        "easy": "/kennzeichen_game/F/F15_easy.JPG",
+        "hard": "/kennzeichen_game/F/F15_hard.JPG",
+        "solution": "/kennzeichen_game/F/F15_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 16,
+      "countryName": "Frankreich",
+      "stages": {
+        "solution": "/kennzeichen_game/F/F16_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 17,
+      "countryName": "Frankreich",
+      "stages": {
+        "solution": "/kennzeichen_game/F/F17_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
       "number": 1,
       "countryName": "Frankreich",
       "stages": {
         "easy": "/kennzeichen_game/F/F1_easy.JPG",
         "hard": "/kennzeichen_game/F/F1_hard.JPG",
         "solution": "/kennzeichen_game/F/F1_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 2,
+      "countryName": "Frankreich",
+      "stages": {
+        "solution": "/kennzeichen_game/F/F2_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 3,
+      "countryName": "Frankreich",
+      "stages": {
+        "easy": "/kennzeichen_game/F/F3_easy.JPG",
+        "solution": "/kennzeichen_game/F/F3_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 4,
+      "countryName": "Frankreich",
+      "stages": {
+        "solution": "/kennzeichen_game/F/F4_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 5,
+      "countryName": "Frankreich",
+      "stages": {
+        "easy": "/kennzeichen_game/F/F5_easy.JPG",
+        "hard": "/kennzeichen_game/F/F5_hard.JPG",
+        "harder": "/kennzeichen_game/F/F5_harder.JPG",
+        "solution": "/kennzeichen_game/F/F5_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 6,
+      "countryName": "Frankreich",
+      "stages": {
+        "easy": "/kennzeichen_game/F/F6_easy.JPG",
+        "hard": "/kennzeichen_game/F/F6_hard.JPG",
+        "solution": "/kennzeichen_game/F/F6_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 7,
+      "countryName": "Frankreich",
+      "stages": {
+        "solution": "/kennzeichen_game/F/F7_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 8,
+      "countryName": "Frankreich",
+      "stages": {
+        "easy": "/kennzeichen_game/F/F8_easy.JPG",
+        "hard": "/kennzeichen_game/F/F8_hard.JPG",
+        "solution": "/kennzeichen_game/F/F8_solution.JPG"
+      }
+    },
+    {
+      "oval": "F",
+      "number": 9,
+      "countryName": "Frankreich",
+      "stages": {
+        "easy": "/kennzeichen_game/F/F9_easy.JPG",
+        "hard": "/kennzeichen_game/F/F9_hard.JPG",
+        "solution": "/kennzeichen_game/F/F9_solution.JPG"
       }
     },
     {
