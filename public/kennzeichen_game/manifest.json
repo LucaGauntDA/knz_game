@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-18T21:27:48.055Z",
+  "generatedAt": "2026-12-23T18:20:57.861Z",
   "plates": [
     {
       "oval": "A",
@@ -2026,6 +2026,16 @@
       }
     },
     {
+      "oval": "M",
+      "number": 2,
+      "countryName": "Malta",
+      "stages": {
+        "easy": "/kennzeichen_game/M/M2_easy.JPG",
+        "hard": "/kennzeichen_game/M/M2_hard.JPG",
+        "solution": "/kennzeichen_game/M/M2_solution.JPG"
+      }
+    },
+    {
       "oval": "MA",
       "number": 1,
       "countryName": "Marokko",
@@ -2233,11 +2243,143 @@
     },
     {
       "oval": "NL",
+      "number": 10,
+      "countryName": "Niederlande",
+      "stages": {
+        "solution": "/kennzeichen_game/NL/NL10_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
+      "number": 11,
+      "countryName": "Niederlande",
+      "stages": {
+        "solution": "/kennzeichen_game/NL/NL11_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
+      "number": 12,
+      "countryName": "Niederlande",
+      "stages": {
+        "solution": "/kennzeichen_game/NL/NL12_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
+      "number": 13,
+      "countryName": "Niederlande",
+      "stages": {
+        "easy": "/kennzeichen_game/NL/NL13_easy.JPG",
+        "hard": "/kennzeichen_game/NL/NL13_hard.JPG",
+        "solution": "/kennzeichen_game/NL/NL13_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
+      "number": 14,
+      "countryName": "Niederlande",
+      "stages": {
+        "solution": "/kennzeichen_game/NL/NL14_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
+      "number": 15,
+      "countryName": "Niederlande",
+      "stages": {
+        "easy": "/kennzeichen_game/NL/NL15_easy.JPG",
+        "hard": "/kennzeichen_game/NL/NL15_hard.JPG",
+        "solution": "/kennzeichen_game/NL/NL15_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
+      "number": 16,
+      "countryName": "Niederlande",
+      "stages": {
+        "easy": "/kennzeichen_game/NL/NL16_easy.JPG",
+        "hard": "/kennzeichen_game/NL/NL16_hard.JPG",
+        "solution": "/kennzeichen_game/NL/NL16_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
       "number": 1,
       "countryName": "Niederlande",
       "stages": {
         "easy": "/kennzeichen_game/NL/NL1_easy.JPG",
         "solution": "/kennzeichen_game/NL/NL1_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
+      "number": 2,
+      "countryName": "Niederlande",
+      "stages": {
+        "solution": "/kennzeichen_game/NL/NL2_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
+      "number": 3,
+      "countryName": "Niederlande",
+      "stages": {
+        "easy": "/kennzeichen_game/NL/NL3_easy.JPG",
+        "hard": "/kennzeichen_game/NL/NL3_hard.JPG",
+        "solution": "/kennzeichen_game/NL/NL3_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
+      "number": 4,
+      "countryName": "Niederlande",
+      "stages": {
+        "easy": "/kennzeichen_game/NL/NL4_easy.JPG",
+        "hard": "/kennzeichen_game/NL/NL4_hard.JPG",
+        "solution": "/kennzeichen_game/NL/NL4_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
+      "number": 5,
+      "countryName": "Niederlande",
+      "stages": {
+        "solution": "/kennzeichen_game/NL/NL5_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
+      "number": 6,
+      "countryName": "Niederlande",
+      "stages": {
+        "solution": "/kennzeichen_game/NL/NL6_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
+      "number": 7,
+      "countryName": "Niederlande",
+      "stages": {
+        "solution": "/kennzeichen_game/NL/NL7_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
+      "number": 8,
+      "countryName": "Niederlande",
+      "stages": {
+        "easy": "/kennzeichen_game/NL/NL8_easy.JPG",
+        "hard": "/kennzeichen_game/NL/NL8_hard.JPG",
+        "solution": "/kennzeichen_game/NL/NL8_solution.JPG"
+      }
+    },
+    {
+      "oval": "NL",
+      "number": 9,
+      "countryName": "Niederlande",
+      "stages": {
+        "solution": "/kennzeichen_game/NL/NL9_solution.JPG"
       }
     },
     {
