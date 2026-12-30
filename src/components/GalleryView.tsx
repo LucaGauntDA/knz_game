@@ -249,15 +249,15 @@ export const GalleryView: React.FC<GalleryViewProps> = ({ plates, onSelectCountr
               </div>
             )}
 
-            {/* Uploaded IMG_7808 Image Section (Non-interactive) */}
+            {/* Uploaded World Map Image Section (Non-interactive) */}
             <div className="w-full mb-12 flex flex-col items-center">
               <div className="w-full max-w-2xl flex items-center justify-center bg-transparent">
                 <img
-                  src="/assets/aistudio/img_7808.jpeg"
+                  src="/assets/aistudio/IMG_8556_cb42e792.jpeg"
                   onError={(e) => {
-                    (e.currentTarget as HTMLImageElement).src = '/assets/aistudio/IMG_7808.jpeg';
+                    (e.currentTarget as HTMLImageElement).src = '/assets/aistudio/img_7808.jpeg';
                   }}
-                  alt="IMG 7808"
+                  alt="World Map"
                   className="w-full h-auto object-contain select-none drop-shadow-md rounded-lg pointer-events-none"
                   draggable={false}
                 />
