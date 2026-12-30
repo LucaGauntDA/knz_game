@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-23T18:20:57.861Z",
+  "generatedAt": "2026-12-30T21:40:58.266Z",
   "plates": [
     {
       "oval": "A",
@@ -908,11 +908,161 @@
     },
     {
       "oval": "CZ",
+      "number": 10,
+      "countryName": "Tschechien",
+      "stages": {
+        "easy": "/kennzeichen_game/CZ/CZ10_easy.JPG",
+        "hard": "/kennzeichen_game/CZ/CZ10_hard.JPG",
+        "solution": "/kennzeichen_game/CZ/CZ10_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 11,
+      "countryName": "Tschechien",
+      "stages": {
+        "solution": "/kennzeichen_game/CZ/CZ11_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 12,
+      "countryName": "Tschechien",
+      "stages": {
+        "solution": "/kennzeichen_game/CZ/CZ12_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 13,
+      "countryName": "Tschechien",
+      "stages": {
+        "solution": "/kennzeichen_game/CZ/CZ13_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 14,
+      "countryName": "Tschechien",
+      "stages": {
+        "solution": "/kennzeichen_game/CZ/CZ14_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 15,
+      "countryName": "Tschechien",
+      "stages": {
+        "solution": "/kennzeichen_game/CZ/CZ15_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 16,
+      "countryName": "Tschechien",
+      "stages": {
+        "solution": "/kennzeichen_game/CZ/CZ16_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 17,
+      "countryName": "Tschechien",
+      "stages": {
+        "solution": "/kennzeichen_game/CZ/CZ17_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 18,
+      "countryName": "Tschechien",
+      "stages": {
+        "easy": "/kennzeichen_game/CZ/CZ18_easy.JPG",
+        "hard": "/kennzeichen_game/CZ/CZ18_hard.JPG",
+        "solution": "/kennzeichen_game/CZ/CZ18_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
       "number": 1,
       "countryName": "Tschechien",
       "stages": {
         "easy": "/kennzeichen_game/CZ/CZ1_easy.JPG",
         "solution": "/kennzeichen_game/CZ/CZ1_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 2,
+      "countryName": "Tschechien",
+      "stages": {
+        "easy": "/kennzeichen_game/CZ/CZ2_easy.JPG",
+        "hard": "/kennzeichen_game/CZ/CZ2_hard.JPG",
+        "solution": "/kennzeichen_game/CZ/CZ2_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 3,
+      "countryName": "Tschechien",
+      "stages": {
+        "easy": "/kennzeichen_game/CZ/CZ3_easy.JPG",
+        "hard": "/kennzeichen_game/CZ/CZ3_hard.JPG",
+        "solution": "/kennzeichen_game/CZ/CZ3_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 4,
+      "countryName": "Tschechien",
+      "stages": {
+        "solution": "/kennzeichen_game/CZ/CZ4_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 5,
+      "countryName": "Tschechien",
+      "stages": {
+        "solution": "/kennzeichen_game/CZ/CZ5_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 6,
+      "countryName": "Tschechien",
+      "stages": {
+        "solution": "/kennzeichen_game/CZ/CZ6_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 7,
+      "countryName": "Tschechien",
+      "stages": {
+        "easy": "/kennzeichen_game/CZ/CZ7_easy.JPG",
+        "hard": "/kennzeichen_game/CZ/CZ7_hard.JPG",
+        "solution": "/kennzeichen_game/CZ/CZ7_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 8,
+      "countryName": "Tschechien",
+      "stages": {
+        "easy": "/kennzeichen_game/CZ/CZ8_easy.JPG",
+        "hard": "/kennzeichen_game/CZ/CZ8_hard.JPG",
+        "solution": "/kennzeichen_game/CZ/CZ8_solution.JPG"
+      }
+    },
+    {
+      "oval": "CZ",
+      "number": 9,
+      "countryName": "Tschechien",
+      "stages": {
+        "easy": "/kennzeichen_game/CZ/CZ9_easy.JPG",
+        "hard": "/kennzeichen_game/CZ/CZ9_hard.JPG",
+        "solution": "/kennzeichen_game/CZ/CZ9_solution.JPG"
       }
     },
     {
@@ -1378,12 +1528,94 @@
     },
     {
       "oval": "FL",
+      "number": 10,
+      "countryName": "Liechtenstein",
+      "stages": {
+        "easy": "/kennzeichen_game/FL/FL10_easy.JPG",
+        "solution": "/kennzeichen_game/FL/FL10_solution.JPG"
+      }
+    },
+    {
+      "oval": "FL",
       "number": 1,
       "countryName": "Liechtenstein",
       "stages": {
         "easy": "/kennzeichen_game/FL/FL1_easy.JPG",
         "hard": "/kennzeichen_game/FL/FL1_hard.JPG",
         "solution": "/kennzeichen_game/FL/FL1_solution.JPG"
+      }
+    },
+    {
+      "oval": "FL",
+      "number": 2,
+      "countryName": "Liechtenstein",
+      "stages": {
+        "easy": "/kennzeichen_game/FL/FL2_easy.JPG",
+        "hard": "/kennzeichen_game/FL/FL2_hard.JPG",
+        "solution": "/kennzeichen_game/FL/FL2_solution.JPG"
+      }
+    },
+    {
+      "oval": "FL",
+      "number": 3,
+      "countryName": "Liechtenstein",
+      "stages": {
+        "easy": "/kennzeichen_game/FL/FL3_easy.JPG",
+        "hard": "/kennzeichen_game/FL/FL3_hard.JPG",
+        "solution": "/kennzeichen_game/FL/FL3_solution.JPG"
+      }
+    },
+    {
+      "oval": "FL",
+      "number": 4,
+      "countryName": "Liechtenstein",
+      "stages": {
+        "easy": "/kennzeichen_game/FL/FL4_easy.JPG",
+        "solution": "/kennzeichen_game/FL/FL4_solution.JPG"
+      }
+    },
+    {
+      "oval": "FL",
+      "number": 5,
+      "countryName": "Liechtenstein",
+      "stages": {
+        "easy": "/kennzeichen_game/FL/FL5_easy.JPG",
+        "solution": "/kennzeichen_game/FL/FL5_solution.JPG"
+      }
+    },
+    {
+      "oval": "FL",
+      "number": 6,
+      "countryName": "Liechtenstein",
+      "stages": {
+        "easy": "/kennzeichen_game/FL/FL6_easy.JPG",
+        "solution": "/kennzeichen_game/FL/FL6_solution.JPG"
+      }
+    },
+    {
+      "oval": "FL",
+      "number": 7,
+      "countryName": "Liechtenstein",
+      "stages": {
+        "solution": "/kennzeichen_game/FL/FL7_solution.JPG"
+      }
+    },
+    {
+      "oval": "FL",
+      "number": 8,
+      "countryName": "Liechtenstein",
+      "stages": {
+        "easy": "/kennzeichen_game/FL/FL8_easy.JPG",
+        "solution": "/kennzeichen_game/FL/FL8_solution.JPG"
+      }
+    },
+    {
+      "oval": "FL",
+      "number": 9,
+      "countryName": "Liechtenstein",
+      "stages": {
+        "easy": "/kennzeichen_game/FL/FL9_easy.JPG",
+        "solution": "/kennzeichen_game/FL/FL9_solution.JPG"
       }
     },
     {
@@ -1972,11 +2204,139 @@
     },
     {
       "oval": "L",
+      "number": 10,
+      "countryName": "Luxemburg",
+      "stages": {
+        "easy": "/kennzeichen_game/L/L10_easy.JPG",
+        "hard": "/kennzeichen_game/L/L10_hard.JPG",
+        "solution": "/kennzeichen_game/L/L10_solution.JPG"
+      }
+    },
+    {
+      "oval": "L",
+      "number": 11,
+      "countryName": "Luxemburg",
+      "stages": {
+        "easy": "/kennzeichen_game/L/L11_easy.JPG",
+        "hard": "/kennzeichen_game/L/L11_hard.JPG",
+        "solution": "/kennzeichen_game/L/L11_solution.JPG"
+      }
+    },
+    {
+      "oval": "L",
+      "number": 12,
+      "countryName": "Luxemburg",
+      "stages": {
+        "easy": "/kennzeichen_game/L/L12_easy.JPG",
+        "hard": "/kennzeichen_game/L/L12_hard.JPG",
+        "solution": "/kennzeichen_game/L/L12_solution.JPG"
+      }
+    },
+    {
+      "oval": "L",
+      "number": 13,
+      "countryName": "Luxemburg",
+      "stages": {
+        "easy": "/kennzeichen_game/L/L13_easy.JPG",
+        "solution": "/kennzeichen_game/L/L13_solution.JPG"
+      }
+    },
+    {
+      "oval": "L",
+      "number": 14,
+      "countryName": "Luxemburg",
+      "stages": {
+        "easy": "/kennzeichen_game/L/L14_easy.JPG",
+        "hard": "/kennzeichen_game/L/L14_hard.JPG",
+        "solution": "/kennzeichen_game/L/L14_solution.JPG"
+      }
+    },
+    {
+      "oval": "L",
+      "number": 15,
+      "countryName": "Luxemburg",
+      "stages": {
+        "easy": "/kennzeichen_game/L/L15_easy.JPG",
+        "hard": "/kennzeichen_game/L/L15_hard.JPG",
+        "solution": "/kennzeichen_game/L/L15_solution.JPG"
+      }
+    },
+    {
+      "oval": "L",
       "number": 1,
       "countryName": "Luxemburg",
       "stages": {
         "easy": "/kennzeichen_game/L/L1_easy.JPG",
         "solution": "/kennzeichen_game/L/L1_solution.JPG"
+      }
+    },
+    {
+      "oval": "L",
+      "number": 2,
+      "countryName": "Luxemburg",
+      "stages": {
+        "easy": "/kennzeichen_game/L/L2_easy.JPG",
+        "hard": "/kennzeichen_game/L/L2_hard.JPG",
+        "solution": "/kennzeichen_game/L/L2_solution.JPG"
+      }
+    },
+    {
+      "oval": "L",
+      "number": 3,
+      "countryName": "Luxemburg",
+      "stages": {
+        "easy": "/kennzeichen_game/L/L3_easy.JPG",
+        "solution": "/kennzeichen_game/L/L3_solution.JPG"
+      }
+    },
+    {
+      "oval": "L",
+      "number": 4,
+      "countryName": "Luxemburg",
+      "stages": {
+        "solution": "/kennzeichen_game/L/L4_solution.JPG"
+      }
+    },
+    {
+      "oval": "L",
+      "number": 5,
+      "countryName": "Luxemburg",
+      "stages": {
+        "solution": "/kennzeichen_game/L/L5_solution.JPG"
+      }
+    },
+    {
+      "oval": "L",
+      "number": 6,
+      "countryName": "Luxemburg",
+      "stages": {
+        "solution": "/kennzeichen_game/L/L6_solution.JPG"
+      }
+    },
+    {
+      "oval": "L",
+      "number": 7,
+      "countryName": "Luxemburg",
+      "stages": {
+        "solution": "/kennzeichen_game/L/L7_solution.JPG"
+      }
+    },
+    {
+      "oval": "L",
+      "number": 8,
+      "countryName": "Luxemburg",
+      "stages": {
+        "solution": "/kennzeichen_game/L/L8_solution.JPG"
+      }
+    },
+    {
+      "oval": "L",
+      "number": 9,
+      "countryName": "Luxemburg",
+      "stages": {
+        "easy": "/kennzeichen_game/L/L9_easy.JPG",
+        "hard": "/kennzeichen_game/L/L9_hard.JPG",
+        "solution": "/kennzeichen_game/L/L9_solution.JPG"
       }
     },
     {
@@ -2426,6 +2786,84 @@
       "stages": {
         "easy": "/kennzeichen_game/PL/PL1_easy.JPG",
         "solution": "/kennzeichen_game/PL/PL1_solution.JPG"
+      }
+    },
+    {
+      "oval": "PL",
+      "number": 2,
+      "countryName": "Polen",
+      "stages": {
+        "easy": "/kennzeichen_game/PL/PL2_easy.JPG",
+        "hard": "/kennzeichen_game/PL/PL2_hard.JPG",
+        "solution": "/kennzeichen_game/PL/PL2_solution.JPG"
+      }
+    },
+    {
+      "oval": "PL",
+      "number": 3,
+      "countryName": "Polen",
+      "stages": {
+        "easy": "/kennzeichen_game/PL/PL3_easy.JPG",
+        "hard": "/kennzeichen_game/PL/PL3_hard.JPG",
+        "solution": "/kennzeichen_game/PL/PL3_solution.JPG"
+      }
+    },
+    {
+      "oval": "PL",
+      "number": 4,
+      "countryName": "Polen",
+      "stages": {
+        "easy": "/kennzeichen_game/PL/PL4_easy.JPG",
+        "hard": "/kennzeichen_game/PL/PL4_hard.JPG",
+        "solution": "/kennzeichen_game/PL/PL4_solution.JPG"
+      }
+    },
+    {
+      "oval": "PL",
+      "number": 5,
+      "countryName": "Polen",
+      "stages": {
+        "easy": "/kennzeichen_game/PL/PL5_easy.JPG",
+        "hard": "/kennzeichen_game/PL/PL5_hard.JPG",
+        "solution": "/kennzeichen_game/PL/PL5_solution.JPG"
+      }
+    },
+    {
+      "oval": "PL",
+      "number": 6,
+      "countryName": "Polen",
+      "stages": {
+        "easy": "/kennzeichen_game/PL/PL6_easy.JPG",
+        "hard": "/kennzeichen_game/PL/PL6_hard.JPG",
+        "solution": "/kennzeichen_game/PL/PL6_solution.JPG"
+      }
+    },
+    {
+      "oval": "PL",
+      "number": 7,
+      "countryName": "Polen",
+      "stages": {
+        "easy": "/kennzeichen_game/PL/PL7_easy.JPG",
+        "hard": "/kennzeichen_game/PL/PL7_hard.JPG",
+        "solution": "/kennzeichen_game/PL/PL7_solution.JPG"
+      }
+    },
+    {
+      "oval": "PL",
+      "number": 8,
+      "countryName": "Polen",
+      "stages": {
+        "solution": "/kennzeichen_game/PL/PL8_solution.JPG"
+      }
+    },
+    {
+      "oval": "PL",
+      "number": 9,
+      "countryName": "Polen",
+      "stages": {
+        "easy": "/kennzeichen_game/PL/PL9_easy.JPG",
+        "hard": "/kennzeichen_game/PL/PL9_hard.JPG",
+        "solution": "/kennzeichen_game/PL/PL9_solution.JPG"
       }
     },
     {
